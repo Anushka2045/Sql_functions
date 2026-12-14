@@ -1,0 +1,20 @@
+CREATE TABLE students (
+    student_id INT PRIMARY KEY,
+    student_name VARCHAR(100),
+    gender VARCHAR(10),
+    age INT,
+    branch VARCHAR(20),
+    year_of_study INT,
+    semester INT,
+    cgpa DECIMAL(3,2),
+    percentage DECIMAL(5,2),
+    attendance DECIMAL(5,2),
+    backlogs INT,
+    city VARCHAR(50),
+    email VARCHAR(100),
+    skills VARCHAR(200),
+    internship VARCHAR(10),
+    placement_status VARCHAR(20),
+    company VARCHAR(100),
+    package_lpa DECIMAL(5,2)
+);
